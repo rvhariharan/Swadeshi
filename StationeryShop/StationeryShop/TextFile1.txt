@@ -1,0 +1,4 @@
+﻿Add delete option
+	worker and student
+worker view student
+	delete the student

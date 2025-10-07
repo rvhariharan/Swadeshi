@@ -1,0 +1,370 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{CD6116C5-9A7B-4DC9-B048-37BDF5C7BD4B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>StationeryShop</RootNamespace>
+    <AssemblyName>StationeryShop</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddProductDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddProductDetails.Designer.cs">
+      <DependentUpon>AddProductDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminForgetPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminForgetPassword.Designer.cs">
+      <DependentUpon>AdminForgetPassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminLogin.Designer.cs">
+      <DependentUpon>AdminLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminMainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminMainForm.Designer.cs">
+      <DependentUpon>AdminMainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminUpdateAmount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminUpdateAmount.Designer.cs">
+      <DependentUpon>AdminUpdateAmount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminViewSalesReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminViewSalesReport.Designer.cs">
+      <DependentUpon>AdminViewSalesReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminViewStudentDepositCostDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminViewStudentDepositCostDetails.Designer.cs">
+      <DependentUpon>AdminViewStudentDepositCostDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminViewStudentDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminViewStudentDetails.Designer.cs">
+      <DependentUpon>AdminViewStudentDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminViewWorkerDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminViewWorkerDetails.Designer.cs">
+      <DependentUpon>AdminViewWorkerDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AmountForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AmountForm.Designer.cs">
+      <DependentUpon>AmountForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AmountPayment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AmountPayment.Designer.cs">
+      <DependentUpon>AmountPayment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ConnectionClass.cs" />
+    <Compile Include="DeleteAllRecord.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DeleteAllRecord.Designer.cs">
+      <DependentUpon>DeleteAllRecord.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FirstForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FirstForm.Designer.cs">
+      <DependentUpon>FirstForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SSDBDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SSDBDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="StudentPurchaseProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StudentPurchaseProduct.Designer.cs">
+      <DependentUpon>StudentPurchaseProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StudentRegistration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StudentRegistration.Designer.cs">
+      <DependentUpon>StudentRegistration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ViewProductDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ViewProductDetails.Designer.cs">
+      <DependentUpon>ViewProductDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WorkerLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WorkerLogin.Designer.cs">
+      <DependentUpon>WorkerLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WorkerMainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WorkerMainForm.Designer.cs">
+      <DependentUpon>WorkerMainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WorkerRegistration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WorkerRegistration.Designer.cs">
+      <DependentUpon>WorkerRegistration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WorkerViewSalesReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WorkerViewSalesReport.Designer.cs">
+      <DependentUpon>WorkerViewSalesReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WorkerViewStudentBalanceAmount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WorkerViewStudentBalanceAmount.Designer.cs">
+      <DependentUpon>WorkerViewStudentBalanceAmount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WorkerViewStudentDepositCostDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WorkerViewStudentDepositCostDetails.Designer.cs">
+      <DependentUpon>WorkerViewStudentDepositCostDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WorkerViewStudentDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WorkerViewStudentDetails.Designer.cs">
+      <DependentUpon>WorkerViewStudentDetails.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AddProductDetails.resx">
+      <DependentUpon>AddProductDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminForgetPassword.resx">
+      <DependentUpon>AdminForgetPassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminLogin.resx">
+      <DependentUpon>AdminLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminMainForm.resx">
+      <DependentUpon>AdminMainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminUpdateAmount.resx">
+      <DependentUpon>AdminUpdateAmount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminViewSalesReport.resx">
+      <DependentUpon>AdminViewSalesReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminViewStudentDepositCostDetails.resx">
+      <DependentUpon>AdminViewStudentDepositCostDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminViewStudentDetails.resx">
+      <DependentUpon>AdminViewStudentDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminViewWorkerDetails.resx">
+      <DependentUpon>AdminViewWorkerDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AmountForm.resx">
+      <DependentUpon>AmountForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AmountPayment.resx">
+      <DependentUpon>AmountPayment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DeleteAllRecord.resx">
+      <DependentUpon>DeleteAllRecord.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FirstForm.resx">
+      <DependentUpon>FirstForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="StudentPurchaseProduct.resx">
+      <DependentUpon>StudentPurchaseProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StudentRegistration.resx">
+      <DependentUpon>StudentRegistration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewProductDetails.resx">
+      <DependentUpon>ViewProductDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WorkerLogin.resx">
+      <DependentUpon>WorkerLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WorkerMainForm.resx">
+      <DependentUpon>WorkerMainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WorkerRegistration.resx">
+      <DependentUpon>WorkerRegistration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WorkerViewSalesReport.resx">
+      <DependentUpon>WorkerViewSalesReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WorkerViewStudentBalanceAmount.resx">
+      <DependentUpon>WorkerViewStudentBalanceAmount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WorkerViewStudentDepositCostDetails.resx">
+      <DependentUpon>WorkerViewStudentDepositCostDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WorkerViewStudentDetails.resx">
+      <DependentUpon>WorkerViewStudentDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="SSDBDataSet.xsc">
+      <DependentUpon>SSDBDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="SSDBDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SSDBDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SSDBDataSet.xss">
+      <DependentUpon>SSDBDataSet.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="TextFile1.txt" />
+    <None Include="Resources\cta-background1.jpg" />
+    <None Include="Resources\blog-2.jpg" />
+    <None Include="Resources\cta-background.jpg" />
+    <None Include="Resources\hero3.jpg" />
+    <None Include="Resources\hero.jpg" />
+    <None Include="Resources\hero1.jpg" />
+    <Content Include="SSDB.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SSDB_log.ldf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <DependentUpon>SSDB.mdf</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0,Profile=Client">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 Client Profile %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Sql.Server.Express.10.0">
+      <Visible>False</Visible>
+      <ProductName>SQL Server 2008 Express</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.4.5">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 4.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
